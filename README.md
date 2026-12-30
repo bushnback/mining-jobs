@@ -26,9 +26,9 @@ Self-contained: own database, own Metabase, own Docker network. Nothing is share
 
 ```bash
 docker compose up -d                                              # start everything
-docker compose run --rm app python -m pipeline.update             # update now (all, or --only bhp pls)
+docker compose run --rm app python -m pipeline.update             # update now (all, or --only <company> ...)
 docker compose run --rm app python -m pipeline.update --enrich    # re-derive place, pay, category... without downloading
-docker compose run --rm app python -m sources.dryrun bhp pls          # try sources without saving anything
+docker compose run --rm app python -m sources.dryrun <company>          # try sources without saving anything
 docker compose run --rm app python -m pipeline.review             # quality report: missed pay, uncategorised jobs, no place
 docker compose run --rm app python -m dashboards.build            # rebuild the dashboards (links stay the same)
 docker compose run --rm app python -m dashboards.check            # run every card with every filter
@@ -47,11 +47,10 @@ only after a complete listing without them, and never when a listing suddenly sh
 
 ## Rules
 
-- **Reading:** obeys robots.txt including Crawl-delay, at least 1 second between requests to a site, stops at bot protection. Companies marked
-  `ignore_robots` in `config/companies.json` are read despite a robots.txt block (the owner's decision), still at the delay it asks for. Sites that refuse are
-  listed as skipped in `config/companies.json` and on the Data sources page. Full ad pages are re-read after 7 days, otherwise only new ones.
+- **Reading:** at least 1 second between requests to a site, longer if its robots.txt asks for it; stops at bot protection. Settings per company, including
+  whether a robots.txt block applies, are in `config/companies.json`. Full ad pages are re-read after 7 days, otherwise only new ones.
 - **Lists read by hand:** for a site that keeps programs out, a person can open the job list in their own browser and save it with
-  `python -m pipeline.import_list westgold data/westgold.json` (format in the script). These are link-only and stay current for 30 days.
+  `python -m pipeline.import_list <company> data/<company>.json` (format in the script). These are link-only and stay current for 30 days.
 - **Blocked ad pages:** where a site offers its sitemap but blocks the ad pages, jobs are listed by title and place from the sitemap links, without pay or details.
 - **Pay:** only what the ad says. Yearly figures: hourly x 1,976 h, daily x 230 days. Bonuses and allowances are ignored.
 - **Place:** the mine if the title, location or text names it, else the town, else a region, else the state (labelled "not stated").
