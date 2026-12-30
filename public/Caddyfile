@@ -1,0 +1,26 @@
+# Public front door (127.0.0.1:8096, behind the Cloudflare tunnel). Only the read-only public dashboards and what they need
+# reach Metabase; its login, admin pages, SQL editor and signed-in API are not reachable from the internet.
+{
+	admin off
+}
+
+:80 {
+	@public path /public/* /app/* /api/public/* /api/session/properties /api/geojson/* /favicon.ico
+	handle @public {
+		reverse_proxy metabase:3000
+	}
+	# closed jobs: our saved copy (pipeline/jobpage.py)
+	handle /job/* {
+		reverse_proxy jobpage:8097
+	}
+	handle / {
+		redir * /public/dashboard/{$PUBLIC_DASHBOARD_UUID} 302
+	}
+	handle {
+		respond "Not found" 404
+	}
+	header {
+		X-Robots-Tag "noindex"
+		-Server
+	}
+}

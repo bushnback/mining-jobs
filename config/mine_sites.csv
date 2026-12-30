@@ -1,0 +1,185 @@
+name,company_slug,state,commodity,lat,lon,aliases
+South Flank / Mining Area C,bhp,WA,Iron ore,-22.98,118.97,South Flank|Mining Area C|MAC
+Mt Whaleback (Newman),bhp,WA,Iron ore,-23.36,119.67,Whaleback|Newman Operations|Newman West
+Jimblebar,bhp,WA,Iron ore,-23.38,120.13,Jimblebar|Newman East
+Yandi,bhp,WA,Iron ore,-22.72,119.08,Yandi
+Olympic Dam,bhp,SA,Copper,-30.44,136.87,Olympic Dam
+Prominent Hill,bhp,SA,Copper,-29.72,135.58,Prominent Hill
+Carrapateena,bhp,SA,Copper,-31.23,137.50,Carrapateena
+Goonyella Riverside,bhp,QLD,Coal,-21.82,147.97,Goonyella|Goonyella Riverside
+Peak Downs,bhp,QLD,Coal,-22.26,148.19,Peak Downs
+Saraji,bhp,QLD,Coal,-22.42,148.28,Saraji
+Caval Ridge,bhp,QLD,Coal,-22.12,148.05,Caval Ridge
+Broadmeadow,bhp,QLD,Coal,-21.80,148.00,Broadmeadow Mine|Broadmeadow
+Mt Arthur Coal,bhp,NSW,Coal,-32.35,150.88,Mt Arthur|Mount Arthur
+Tom Price,rio-tinto,WA,Iron ore,-22.75,117.77,Mount Tom Price|Tom Price
+Paraburdoo,rio-tinto,WA,Iron ore,-23.23,117.62,Paraburdoo|Greater Paraburdoo
+Brockman,rio-tinto,WA,Iron ore,-22.60,117.20,Brockman 4|Brockman 2|Brockman
+Marandoo,rio-tinto,WA,Iron ore,-22.64,118.13,Marandoo
+West Angelas,rio-tinto,WA,Iron ore,-23.17,118.79,West Angelas|West Angeles
+Hope Downs,rio-tinto,WA,Iron ore,-22.95,119.12,Hope Downs
+Yandicoogina,rio-tinto,WA,Iron ore,-22.77,119.23,Yandicoogina
+Gudai-Darri,rio-tinto,WA,Iron ore,-22.53,119.05,Gudai-Darri|Gudai Darri|Koodaideri
+Robe Valley,rio-tinto,WA,Iron ore,-21.74,116.25,Robe Valley|Mesa A|Mesa J|Pannawonica
+Western Range,rio-tinto,WA,Iron ore,-23.23,117.48,Western Range
+Weipa / Amrun,rio-tinto,QLD,Bauxite & alumina,-12.95,141.65,Amrun|Weipa
+Argyle,rio-tinto,WA,Diamonds,-16.71,128.39,Argyle Diamond
+Gove,rio-tinto,NT,Bauxite & alumina,-12.27,136.82,Gove Operations|Gove
+Dampier Salt,rio-tinto,WA,Salt,-20.72,116.75,Dampier Salt
+Cloudbreak,fortescue,WA,Iron ore,-22.33,119.40,Cloudbreak
+Christmas Creek,fortescue,WA,Iron ore,-22.40,119.75,Christmas Creek
+Solomon,fortescue,WA,Iron ore,-22.12,117.87,Solomon Hub|Solomon|Firetail|Kings Valley
+Eliwana,fortescue,WA,Iron ore,-22.45,116.90,Eliwana
+Iron Bridge,fortescue,WA,Iron ore,-21.30,118.87,Iron Bridge
+Roy Hill,hancock-iron-ore,WA,Iron ore,-22.60,119.96,Roy Hill
+Atlas Iron (Mt Webber / Sanjiv Ridge),hancock-iron-ore,WA,Iron ore,-21.52,119.29,Mt Webber|Mount Webber|Sanjiv Ridge|Miralga Creek
+Mount Isa Mines,glencore,QLD,Zinc & lead,-20.72,139.48,Mount Isa Mines|Mt Isa Mines|George Fisher|Black Star
+Ernest Henry,evolution,QLD,Copper,-20.44,140.71,Ernest Henry
+McArthur River,glencore,NT,Zinc & lead,-16.44,136.08,McArthur River|MRM
+Murrin Murrin,glencore,WA,Nickel,-28.77,121.89,Murrin Murrin|Minara
+Hail Creek,glencore,QLD,Coal,-21.50,148.37,Hail Creek
+Clermont,glencore,QLD,Coal,-22.72,147.63,Clermont Open Cut|Clermont Coal|Clermont Mine
+Newlands,glencore,QLD,Coal,-21.23,147.92,Newlands
+Collinsville,glencore,QLD,Coal,-20.57,147.80,Collinsville Coal|Collinsville Mine
+Rolleston,glencore,QLD,Coal,-24.44,148.42,Rolleston
+Oaky Creek,glencore,QLD,Coal,-23.07,148.50,Oaky Creek
+Bulga,glencore,NSW,Coal,-32.68,151.10,Bulga Coal|Bulga Open Cut|Bulga
+Ulan,glencore,NSW,Coal,-32.25,149.75,Ulan Coal|Ulan West|Ulan
+Mangoola,glencore,NSW,Coal,-32.30,150.70,Mangoola
+Ravensworth,glencore,NSW,Coal,-32.44,151.02,Ravensworth
+Mt Owen,glencore,NSW,Coal,-32.39,151.10,Mt Owen|Mount Owen
+United Wambo,glencore,NSW,Coal,-32.59,150.98,United Wambo
+Cannington,south32,QLD,Zinc & lead,-21.87,140.91,Cannington
+Worsley Alumina,south32,WA,Bauxite & alumina,-33.23,116.07,Worsley|Boddington Bauxite
+GEMCO (Groote Eylandt),south32,NT,Manganese,-13.98,136.46,GEMCO|Groote Eylandt
+Boddington,newmont,WA,Gold,-32.75,116.36,Boddington Gold|Newmont Boddington|Boddington
+Tanami,newmont,NT,Gold,-20.54,130.31,Tanami|Granites
+Cadia,newmont,NSW,Gold,-33.46,148.99,Cadia
+KCGM Super Pit,northern-star,WA,Gold,-30.78,121.50,KCGM|Super Pit|Fimiston|Mt Charlotte
+Jundee,northern-star,WA,Gold,-26.36,120.64,Jundee
+Kanowna Belle,northern-star,WA,Gold,-30.61,121.57,Kanowna Belle|Kanowna
+South Kalgoorlie,northern-star,WA,Gold,-31.02,121.49,South Kalgoorlie|HBJ
+Carosue Dam,northern-star,WA,Gold,-30.13,122.35,Carosue Dam
+Thunderbox,northern-star,WA,Gold,-28.22,121.02,Thunderbox
+Hemi,northern-star,WA,Gold,-20.86,117.93,Hemi
+Mungari,evolution,WA,Gold,-30.79,121.23,Mungari
+Cowal,evolution,NSW,Gold,-33.64,147.40,Cowal
+Northparkes,evolution,NSW,Copper,-32.92,148.05,Northparkes|Parkes
+Agnew,gold-fields,WA,Gold,-28.02,120.50,Agnew|Lawlers
+Granny Smith,gold-fields,WA,Gold,-28.81,122.42,Granny Smith|Wallaby
+St Ives,gold-fields,WA,Gold,-31.32,121.78,St Ives
+Gruyere,gold-fields,WA,Gold,-27.99,123.83,Gruyere
+Sunrise Dam,anglogold-ashanti,WA,Gold,-29.09,122.42,Sunrise Dam
+Tropicana,anglogold-ashanti,WA,Gold,-29.24,124.54,Tropicana|Boston Shaker
+Onslow Iron (Ken's Bore),mineral-resources,WA,Iron ore,-22.42,116.02,Onslow Iron|Ken's Bore|Kens Bore|Ken’s Bore
+Mt Marion,mineral-resources,WA,Lithium,-31.07,121.46,Mt Marion|Mount Marion
+Wodgina,mineral-resources,WA,Lithium,-21.18,118.68,Wodgina
+Bald Hill,mineral-resources,WA,Lithium,-31.51,122.18,Bald Hill
+Iron Valley,mineral-resources,WA,Iron ore,-22.73,119.30,Iron Valley|Wonmunna
+Pilgangoora,pls,WA,Lithium,-21.03,118.91,Pilgangoora|Pilgan
+Kathleen Valley,liontown,WA,Lithium,-27.53,120.54,Kathleen Valley
+Nova,igo,WA,Nickel,-31.82,123.18,Nova Operation|Nova-Bollinger
+Greenbushes,talison,WA,Lithium,-33.86,116.06,Greenbushes
+Kwinana lithium refinery (TLEA),tlea,WA,Lithium,-32.22,115.77,Kwinana
+Kwinana refinery (Covalent),covalent,WA,Lithium,-32.21,115.78,Kwinana
+Mt Holland,covalent,WA,Lithium,-32.10,119.77,Mt Holland|Mount Holland|Earl Grey
+Kemerton,albemarle,WA,Lithium,-33.20,115.77,Kemerton
+Cataby,iluka,WA,Mineral sands & rare earths,-30.72,115.54,Cataby
+Eneabba,iluka,WA,Mineral sands & rare earths,-29.90,115.27,Eneabba
+Jacinth-Ambrosia,iluka,SA,Mineral sands & rare earths,-30.90,132.21,Jacinth
+Balranald,iluka,NSW,Mineral sands & rare earths,-34.32,143.55,Balranald
+Huntly,alcoa,WA,Bauxite & alumina,-32.60,116.10,Huntly
+Willowdale,alcoa,WA,Bauxite & alumina,-32.92,116.03,Willowdale
+Pinjarra refinery,alcoa,WA,Bauxite & alumina,-32.64,115.93,Pinjarra
+Wagerup refinery,alcoa,WA,Bauxite & alumina,-32.92,115.91,Wagerup
+Sino Iron,citic-pacific,WA,Iron ore,-21.09,116.17,Sino Iron|Cape Preston
+Leonora Operations (Gwalia),genesis,WA,Gold,-28.92,121.33,Gwalia|Leonora
+Laverton Operations,genesis,WA,Gold,-28.77,122.44,Laverton
+Duketon,regis,WA,Gold,-27.92,122.31,Duketon|Garden Well|Rosemont|Moolart Well
+Golden Grove,29metals,WA,Copper,-28.77,116.96,Golden Grove
+Capricorn Copper,29metals,QLD,Copper,-19.79,139.33,Capricorn Copper
+Centurion,peabody,QLD,Coal,-21.70,147.98,Centurion|North Goonyella
+Coppabella,peabody,QLD,Coal,-21.86,148.43,Coppabella
+Moorvale,peabody,QLD,Coal,-21.98,148.36,Moorvale
+Wilpinjong,peabody,NSW,Coal,-32.34,149.88,Wilpinjong
+Wambo,peabody,NSW,Coal,-32.57,150.99,Wambo
+Metropolitan,peabody,NSW,Coal,-34.18,150.99,Metropolitan Mine|Metropolitan
+Blackwater,whitehaven,QLD,Coal,-23.75,148.80,Blackwater Mine|Blackwater Operations|Blackwater
+Daunia,whitehaven,QLD,Coal,-22.07,148.30,Daunia
+Winchester South,whitehaven,QLD,Coal,-22.18,148.27,Winchester South
+Maules Creek,whitehaven,NSW,Coal,-30.57,150.14,Maules Creek
+Narrabri,whitehaven,NSW,Coal,-30.52,149.88,Narrabri North|Narrabri Underground|Narrabri
+Tarrawonga,whitehaven,NSW,Coal,-30.65,150.16,Tarrawonga
+Vickery,whitehaven,NSW,Coal,-30.76,150.17,Vickery
+Middlemount,yancoal,QLD,Coal,-22.88,148.64,Middlemount
+Yarrabee,yancoal,QLD,Coal,-23.30,149.02,Yarrabee
+Cameby Downs,yancoal,QLD,Coal,-26.60,150.33,Cameby Downs
+Hunter Valley Operations,yancoal,NSW,Coal,-32.50,150.99,Hunter Valley Operations|HVO
+Mt Thorley Warkworth,yancoal,NSW,Coal,-32.62,151.09,Mt Thorley|Mount Thorley|MTW|Warkworth
+Moolarben,yancoal,NSW,Coal,-32.28,149.77,Moolarben
+Ashton,yancoal,NSW,Coal,-32.47,151.07,Ashton
+Austar,yancoal,NSW,Coal,-32.88,151.33,Austar
+South Walker Creek,stanmore,QLD,Coal,-21.78,148.46,South Walker Creek
+Poitrel,stanmore,QLD,Coal,-22.05,148.24,Poitrel
+Isaac Plains,stanmore,QLD,Coal,-21.98,148.12,Isaac Plains
+Curragh,coronado,QLD,Coal,-23.48,148.88,Curragh
+New Acland,new-hope,QLD,Coal,-27.27,151.71,New Acland|Acland
+Bengalla,new-hope,NSW,Coal,-32.27,150.84,Bengalla
+Carborough Downs,argo,QLD,Coal,-21.95,148.19,Carborough Downs
+Ironbark No. 1,argo,QLD,Coal,-21.70,148.05,Ironbark
+Broadlea,argo,QLD,Coal,-21.85,148.17,Broadlea
+Dugald River,mmg,QLD,Zinc & lead,-20.25,140.15,Dugald River
+Rosebery,mmg,TAS,Zinc & lead,-41.78,145.54,Rosebery
+Cracow,aeris,QLD,Gold,-25.29,150.30,Cracow
+Tritton,aeris,NSW,Copper,-31.40,146.72,Tritton
+Mt Colin,aeris,QLD,Copper,-20.67,140.10,Mt Colin
+Moranbah North,anglo-american,QLD,Coal,-21.88,147.97,Moranbah North
+Grosvenor,anglo-american,QLD,Coal,-21.96,148.02,Grosvenor
+Capcoal (Lake Vermont area),anglo-american,QLD,Coal,-22.99,148.58,Capcoal|Lake Lindsay|Aquila
+Dawson,anglo-american,QLD,Coal,-24.65,150.03,Dawson Mine|Dawson
+Byerwen,,QLD,Coal,-21.32,147.87,Byerwen
+Lake Vermont,,QLD,Coal,-22.45,148.42,Lake Vermont
+Jellinbah,,QLD,Coal,-23.37,148.93,Jellinbah
+Foxleigh,,QLD,Coal,-22.97,148.79,Foxleigh
+Kestrel,kestrel,QLD,Coal,-23.24,148.35,Kestrel
+Ensham,,QLD,Coal,-23.45,148.50,Ensham
+Baralaba North,,QLD,Coal,-24.16,149.81,Baralaba North|Baralaba
+Carmichael,,QLD,Coal,-22.09,146.36,Carmichael
+Olive Downs,,QLD,Coal,-22.17,148.36,Olive Downs
+Meandu,,QLD,Coal,-26.82,151.90,Meandu
+Callide,,QLD,Coal,-24.32,150.63,Callide
+Blair Athol,,QLD,Coal,-22.69,147.54,Blair Athol
+Burton,,QLD,Coal,-21.62,148.17,Burton Mine|Burton
+Mt Pleasant,,NSW,Coal,-32.24,150.84,Mt Pleasant|Mount Pleasant
+Maxwell,,NSW,Coal,-32.42,150.83,Maxwell
+Tahmoor,,NSW,Coal,-34.25,150.58,Tahmoor
+Dendrobium,,NSW,Coal,-34.38,150.75,Dendrobium
+Appin,,NSW,Coal,-34.21,150.79,Appin
+Phosphate Hill,,QLD,Phosphate,-21.88,139.97,Phosphate Hill
+Mt Carlton,,QLD,Gold,-20.26,147.40,Mt Carlton|Mount Carlton
+Ravenswood,,QLD,Gold,-20.10,146.89,Ravenswood
+Century,,QLD,Zinc & lead,-18.72,138.60,Century Mine
+Eva Copper,,QLD,Copper,-20.10,140.17,Eva Copper
+Osborne,,QLD,Copper,-22.08,140.57,Osborne Mine
+Telfer,,WA,Gold,-21.72,122.20,Telfer
+Havieron,,WA,Gold,-21.72,122.62,Havieron
+King of the Hills,,WA,Gold,-28.66,121.15,King of the Hills|KOTH
+Deflector,,WA,Gold,-28.77,115.93,Deflector
+Mount Monger,,WA,Gold,-31.00,122.00,Mount Monger|Mt Monger|Daisy Milano
+Karlawinda,,WA,Gold,-23.80,120.13,Karlawinda
+Mt Magnet,,WA,Gold,-28.06,117.85,Mt Magnet|Mount Magnet
+Edna May,,WA,Gold,-31.28,118.69,Edna May
+Bellevue Gold,,WA,Gold,-27.62,120.60,Bellevue Gold
+Bluebird / Meekatharra,westgold,WA,Gold,-26.70,118.42,Bluebird
+Higginsville,westgold,WA,Gold,-31.75,121.72,Higginsville
+Beta Hunt,westgold,WA,Gold,-31.22,121.67,Beta Hunt
+Mt Weld,,WA,Mineral sands & rare earths,-28.86,122.55,Mt Weld|Mount Weld
+Jimperding / Julimar,,WA,Nickel,-31.51,116.31,Julimar
+Koolyanobbing,,WA,Iron ore,-30.82,119.52,Koolyanobbing
+DeGrussa,,WA,Copper,-25.53,119.32,DeGrussa
+Leinster (Nickel West),bhp,WA,Nickel,-27.82,120.70,Leinster
+Mt Keith,bhp,WA,Nickel,-27.23,120.55,Mt Keith|Mount Keith
+Karara,,WA,Iron ore,-29.18,116.77,Karara
+Mount Magnet,ramelius,WA,Gold,-28.06,117.85,Mount Magnet|Mt Magnet
+Dalgaranga,ramelius,WA,Gold,-27.75,117.05,Dalgaranga|Never Never
+Rebecca-Roe,ramelius,WA,Gold,-30.05,122.4,Rebecca Roe|Rebecca-Roe|Roe Project|Rebecca
