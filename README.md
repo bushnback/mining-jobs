@@ -2,6 +2,9 @@
 
 Collects current job ads straight from the careers systems of Australian miners and their major contractors, works out
 where each job is, what it pays, the roster and the kind of work, and shows them on Metabase dashboards.
+
+Live site: https://miningjobs.infusion-dev.party
+
 Self-contained: own database, own Metabase, own Docker network. Nothing is shared with any other project.
 
 ```

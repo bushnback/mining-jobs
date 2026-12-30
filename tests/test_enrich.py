@@ -78,8 +78,10 @@ def test_perth_metropolitan_is_not_the_mine():
     assert E.locate("Payroll Officer", "Perth Metropolitan", "", nrw)[:2] == ("WA", "Perth")
 
 
-def test_link_only_details():
+def test_link_only_details(monkeypatch):
+    from sources import platforms
     from sources.platforms import from_link
+    monkeypatch.setattr(platforms, "place_slugs", lambda: {"kambalda", "pilbara"})   # the full town list (data/AU.txt) is not in the repository
     t = lambda u: from_link(u, "x")["title"]
     assert t("electricians-2-2-roster-bald-hill-kambalda-wa-australia") == "Electricians 2:2 Roster Bald Hill"
     assert t("eoi-hd-fitter-2-1-2027-pilbara-wa-australia") == "EOI HD Fitter 2:1 2027"
