@@ -111,3 +111,10 @@ def test_list_read_by_hand():
     for loc in ("Perth, WA", "Perth Office", None):              # head office is not where a bogger works
         r = E.locate("Bogger Operator", loc, "", wg)
         assert r[0] == "WA" and r[4] == "State only"
+
+
+def test_successfactors_dates():
+    from sources.text import to_date
+    assert str(to_date("Wed Dec 16 00:00:00 UTC 2026")) == "2026-12-16"
+    assert str(to_date("Fri Jan 15 13:00:00 UTC 2027")) == "2027-01-15"
+    assert str(to_date("2026-12-16")) == "2026-12-16"

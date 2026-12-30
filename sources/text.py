@@ -32,6 +32,8 @@ def to_date(s) -> date | None:
         return datetime.fromtimestamp(int(m[1]) / 1000, timezone.utc).date()
     if m := re.match(r"(\d{4})-(\d\d)-(\d\d)", s):
         return date(*map(int, m.groups()))
+    if m := re.match(r"[A-Z][a-z]{2} ([A-Z][a-z]{2} \d{1,2}) [\d:]{8} \w+ (\d{4})$", s):      # SuccessFactors: "Wed Dec 16 00:00:00 UTC 2026"
+        return datetime.strptime(f"{m[1]} {m[2]}", "%b %d %Y").date()
     s2 = re.sub(r"\b(\d+)(st|nd|rd|th)\b", r"\1", s)
     for f in ("%d %b %Y", "%d-%b-%Y", "%d %B %Y", "%b %d, %Y", "%B %d, %Y", "%d/%m/%Y", "%a, %d %b %Y"):
         try:
