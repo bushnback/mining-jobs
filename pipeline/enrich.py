@@ -102,6 +102,8 @@ def find_mine(texts, company, state, weak=""):
 def locate(title, loc, desc, company):
     loc = re.sub(r"\b(Perth|Brisbane|Sydney|Melbourne|Adelaide) Metro(politan)?\b", r"\1", loc or "", flags=re.I)     # not the Metropolitan mine
     desc = re.sub(r"Solomon Islands?", "", desc)         # not Fortescue's Solomon mine
+    if company.get("head_office") and (not loc or company["head_office"] in loc) and not desc:
+        loc = company["head_office_state"] + ", Australia"      # lists mine jobs under its head office or without a place: only the state is certain
     line = re.search(r"(?im)^[-• ]*(?:work |job |site )?location\s*[:|]\s*(.{3,90})$", desc)
     line = line[1] if line else ""
     state = find_state(loc) or find_state(title) or find_state(line)

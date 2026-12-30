@@ -101,3 +101,13 @@ def test_closed_job_page():
     assert html_escape(LINK_ONLY) in p or LINK_ONLY in p
     assert "Fitter &lt;b&gt;" in p and "javascript:" not in p and "Not stated" not in p
     assert "<script>" not in render(j | dict(description="<script>x</script>")) and "saved copy" in render(j | dict(description="text"))
+
+
+def test_list_read_by_hand():
+    from pipeline.import_list import listing
+    x = listing(dict(read_on="2026-12-30", complete=True, jobs=[dict(id="JR1-1", title="Bogger Operator", url="https://x", location="Perth, WA", days_ago=21), dict(id="JR2", title="Trainer", url="https://y", days_ago=None)]))
+    assert str(x.jobs[0]["posted_on"]) == "2026-12-09" and x.jobs[0]["requisition_id"] == "JR1" and x.jobs[1]["posted_on"] is None
+    wg = dict(slug="westgold", kind="Miner", commodities=["Gold"], scope="all", head_office="Perth", head_office_state="WA")
+    for loc in ("Perth, WA", "Perth Office", None):              # head office is not where a bogger works
+        r = E.locate("Bogger Operator", loc, "", wg)
+        assert r[0] == "WA" and r[4] == "State only"

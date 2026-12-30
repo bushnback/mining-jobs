@@ -13,7 +13,8 @@ SELECT j.id, c.slug AS company_slug, c.name AS company, c.kind AS employer_type,
        CASE WHEN j.pay_unit IS NULL THEN 'Not stated' ELSE 'Stated in the ad' END AS pay_stated,
        coalesce(j.posted_on, j.ad_updated, j.first_seen::date) AS posted, j.ad_updated,
        CASE WHEN coalesce(j.description, '') = '' THEN 'Title and place only: open the ad' ELSE 'Full ad read' END AS details, j.posted_on, j.closes_on, j.first_seen, j.last_seen, j.removed_at, j.search,
-       (j.removed_at IS NULL AND j.last_seen > now() - interval '7 days'
+       (j.removed_at IS NULL AND j.last_seen > now() - CASE WHEN c.status = 'skipped' THEN interval '30 days' ELSE interval '7 days' END   -- skipped: list read by hand
+       
         AND (j.closes_on IS NULL OR j.closes_on >= (now() AT TIME ZONE 'Australia/Perth')::date)) AS live
 FROM job j JOIN company c ON c.slug = j.company_slug WHERE j.mining_related;
 DROP VIEW IF EXISTS v_source;

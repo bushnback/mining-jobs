@@ -50,6 +50,8 @@ only after a complete listing without them, and never when a listing suddenly sh
 - **Reading:** obeys robots.txt including Crawl-delay, at least 1 second between requests to a site, stops at bot protection. Companies marked
   `ignore_robots` in `config/companies.json` are read despite a robots.txt block (the owner's decision), still at the delay it asks for. Sites that refuse are
   listed as skipped in `config/companies.json` and on the Data sources page. Full ad pages are re-read after 7 days, otherwise only new ones.
+- **Lists read by hand:** for a site that keeps programs out, a person can open the job list in their own browser and save it with
+  `python -m pipeline.import_list westgold data/westgold.json` (format in the script). These are link-only and stay current for 30 days.
 - **Blocked ad pages:** where a site offers its sitemap but blocks the ad pages, jobs are listed by title and place from the sitemap links, without pay or details.
 - **Pay:** only what the ad says. Yearly figures: hourly x 1,976 h, daily x 230 days. Bonuses and allowances are ignored.
 - **Place:** the mine if the title, location or text names it, else the town, else a region, else the state (labelled "not stated").
