@@ -1,7 +1,7 @@
 """Save a job list that a person opened in their own browser, for companies whose site keeps programs out:
 python -m pipeline.import_list westgold data/westgold.json
 
-The file: {"read_on": "2026-12-30", "complete": true, "jobs": [{"id", "title", "url", "location", "days_ago"}]}. Jobs are saved as link-only.
+The file: {"read_on": "2026-12-30", "complete": true, "jobs": [{"id", "title", "url", "location", "days_ago", "work_type", "closes_in"}]}. Jobs are saved as link-only.
 Not part of the daily update: repeat it to refresh. The jobs stay current for 30 days after the list was read (db/views.sql)."""
 import json
 import sys
@@ -19,6 +19,7 @@ def listing(data):
     day = date.fromisoformat(data["read_on"])
     return Listing(complete=bool(data["complete"]), jobs=[
         dict(source_job_id=j["id"], requisition_id=j["id"].split("-")[0], title=j["title"], url=j["url"], location_raw=j.get("location"), stub=True,
+             employment_raw=j.get("work_type"), closes_on=day + timedelta(days=j["closes_in"]) if j.get("closes_in") is not None else None,
              posted_on=day - timedelta(days=j["days_ago"]) if j.get("days_ago") is not None else None) for j in data["jobs"]])
 
 
