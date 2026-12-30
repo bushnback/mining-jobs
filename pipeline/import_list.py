@@ -32,8 +32,9 @@ def main(slug, path):
     lock = psycopg.connect(autocommit=True)
     if not lock.execute("SELECT pg_try_advisory_lock(420815)").fetchone()[0]:
         sys.exit("another update is running")
-    with psycopg.connect(row_factory=dict_row) as conn:
+    with psycopg.connect() as conn:                       # plain rows: the town list is read by position
         U.prepare(conn)
+    with psycopg.connect(row_factory=dict_row) as conn:
         rows = {r["source_job_id"]: r for r in conn.execute("SELECT * FROM job WHERE company_slug=%s", (slug,))}
         added, changed, removed, warn, n = U.save(conn, c, listing(data), rows)
         conn.execute("INSERT INTO load_run (company_slug, finished_at, status, listed, added, changed, removed, failed, message) VALUES (%s,now(),%s,%s,%s,%s,%s,0,%s)",
