@@ -49,6 +49,8 @@ only after a complete listing without them, and never when a listing suddenly sh
 
 - **Reading:** at least 1 second between requests to a site, longer if its robots.txt asks for it; stops at bot protection. Settings per company, including
   whether a robots.txt block applies, are in `config/companies.json`. Full ad pages are re-read after 7 days, otherwise only new ones.
+- **Bot protection:** Cloudflare answers with a security check page (HTTP 403 or 429), Amazon's web firewall often with an empty page and HTTP 202.
+  Both count as blocked, never as an empty job list, so no jobs are closed by mistake (`sources/http.py`).
 - **Lists read by hand:** for a site that keeps programs out, a person can open the job list in their own browser and save it with
   `python -m pipeline.import_list <company> data/<company>.json` (format in the script). These are link-only and stay current for 30 days.
 - **Blocked ad pages:** where a site offers its sitemap but blocks the ad pages, jobs are listed by title and place from the sitemap links, without pay or details.
